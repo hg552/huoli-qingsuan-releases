@@ -1,0 +1,177 @@
+{
+  "schema_version": 1,
+  "product": "火力清算",
+  "versions": [
+    {
+      "version": "1.33.0",
+      "date": null,
+      "notes": [
+        "磁盘增加占用面积图和文件列表，可逐层浏览、定位并删除所选文件。",
+        "补充下载记录、程序文件与登记变更等时间证据，完整时间说明缺失原因。",
+        "识别本机型号并展示官方组件保留建议；软件逐行标注本机自带或用户下载，推测来源可手工校正。"
+      ],
+      "assets": [
+        {
+          "kind": "exe",
+          "name": "huoli-cleaner-1.33.0.exe",
+          "url": "https://github.com/hg552/huoli-qingsuan-releases/releases/download/v1.33.0/huoli-cleaner-1.33.0.exe",
+          "size": 16848325,
+          "sha256": "86166261297e473caaf799e3b4f023ff686ecc6550caaa9e83e75319881c444d"
+        }
+      ]
+    },
+    {
+      "version": "1.32.0",
+      "date": null,
+      "notes": [
+        "软件和文件增加时间列，明确标注安装登记、目录/文件创建或首次发现的依据。",
+        "首页可直接查看今天新增的软件，支持近 7 天、近 30 天、时间未知筛选及时间排序。",
+        "首次扫描建立已有软件基线；以后新出现的软件会持续记录首次发现时间。"
+      ],
+      "assets": [
+        {
+          "kind": "exe",
+          "name": "huoli-cleaner-1.32.0.exe",
+          "url": "https://github.com/hg552/huoli-qingsuan-releases/releases/download/v1.32.0/huoli-cleaner-1.32.0.exe",
+          "size": 15853604,
+          "sha256": "4108c71cf1c66e8a6bef836b9a828092a42609137b9cd60eafda75409b6d6900"
+        }
+      ]
+    },
+    {
+      "version": "1.31.0",
+      "date": null,
+      "notes": [
+        "首页改为四个大入口，找文件、卸载软件、扫描残留和查看占用都有操作说明。",
+        "删除后逐项复核并显示未完成原因；官方卸载取消或失败时停止后续清理。",
+        "软件列表可单独筛选，文件夹删除与关联残留扫描分开；历史版本存放 GitHub。"
+      ],
+      "assets": [
+        {
+          "kind": "exe",
+          "name": "huoli-cleaner-1.31.0.exe",
+          "url": "https://github.com/hg552/huoli-qingsuan-releases/releases/download/v1.31.0/huoli-cleaner-1.31.0.exe",
+          "size": 15841502,
+          "sha256": "1fed4def1b733e526a1e8324ba35cd6f542b0055a51aa05dd956e168f253a10e"
+        }
+      ]
+    },
+    {
+      "version": "1.30.0",
+      "date": null,
+      "notes": [
+        "主界面首屏改为大图标：全部文件、桌面文件，以及自动读取的 C 盘、D 盘等磁盘入口。",
+        "桌面文件入口可一键展开；概览可滚动，小窗口下也能看到全部入口。"
+      ],
+      "assets": [
+        {
+          "kind": "exe",
+          "name": "huoli-cleaner-1.30.0.exe",
+          "url": "https://github.com/hg552/huoli-qingsuan-releases/releases/download/v1.30.0/huoli-cleaner-1.30.0.exe",
+          "size": 15786325,
+          "sha256": "ba57f84f198aa5a703b9eac7bdc72b92f3be7e6b05e167ef74abfce0afabeb10"
+        }
+      ]
+    },
+    {
+      "version": "1.29.0",
+      "date": null,
+      "notes": [
+        "残留扫描可复制路径或详情，方便把不认识的项粘贴给 AI 询问后再决定。"
+      ],
+      "assets": [
+        {
+          "kind": "exe",
+          "name": "huoli-cleaner-1.29.0.exe",
+          "url": "https://github.com/hg552/huoli-qingsuan-releases/releases/download/v1.29.0/huoli-cleaner-1.29.0.exe",
+          "size": 15778629,
+          "sha256": "f2a6ac2cda7eb1a2c5b015b175501169346340d9e9fa1ba5170774cd4ac19480"
+        }
+      ]
+    },
+    {
+      "version": "1.28.0",
+      "date": null,
+      "notes": [
+        "索引启动后会自动等待就绪并继续搜索，索引进程随程序退出清理。",
+        "概览显示 Everything 是否可用；程序自检增加查询组件和外观设置检查。",
+        "搜索模式选择移至独立一行，窄窗口下不再拥挤。"
+      ],
+      "assets": [
+        {
+          "kind": "exe",
+          "name": "huoli-cleaner-1.28.0.exe",
+          "url": "https://github.com/hg552/huoli-qingsuan-releases/releases/download/v1.28.0/huoli-cleaner-1.28.0.exe",
+          "size": 15777528,
+          "sha256": "1abe8f69f45be701ddfae6154e6b8af5d1d526505c62b3ecc84b1081cfaec1ba"
+        }
+      ]
+    },
+    {
+      "version": "1.26.0",
+      "date": null,
+      "notes": [
+        "右上角可选择跟随系统、浅色或深色。外观会同步到已打开的窗口，并记住上次选择。"
+      ],
+      "assets": [
+        {
+          "kind": "exe",
+          "name": "huoli-cleaner-1.26.0.exe",
+          "url": "https://github.com/hg552/huoli-qingsuan-releases/releases/download/v1.26.0/huoli-cleaner-1.26.0.exe",
+          "size": 13582881,
+          "sha256": "280d21808d09422975a4a5837415cd0f541803b9e9072f52b85063e31a4ccae8"
+        }
+      ]
+    },
+    {
+      "version": "1.25.0",
+      "date": null,
+      "notes": [
+        "文件和文件夹大小随滚动逐屏读取，返回已浏览的位置可直接查看结果。",
+        "残留目录和清理预览也显示大小；软件安装登记值标为估算。"
+      ],
+      "assets": [
+        {
+          "kind": "exe",
+          "name": "huoli-cleaner-1.25.0.exe",
+          "url": "https://github.com/hg552/huoli-qingsuan-releases/releases/download/v1.25.0/huoli-cleaner-1.25.0.exe",
+          "size": 13578561,
+          "sha256": "f01c4f20e6bfd218d5997d706afe3ebbb99dd5c958e6c84605f801c9aaeccc0b"
+        }
+      ]
+    },
+    {
+      "version": "1.24.0",
+      "date": null,
+      "notes": [
+        "主窗口区分整机扫描与选中项目的操作；Ctrl+F 可筛选左栏。",
+        "支持递归文件扫描、结果排序和 CSV 导出。启动时检查程序健康和新版本，可选本地包或配置 HTTPS 更新源。"
+      ],
+      "assets": [
+        {
+          "kind": "exe",
+          "name": "huoli-cleaner-1.24.0.exe",
+          "url": "https://github.com/hg552/huoli-qingsuan-releases/releases/download/v1.24.0/huoli-cleaner-1.24.0.exe",
+          "size": 13560995,
+          "sha256": "6b694f195c164795d00972bdbc90c5f0a628861b32214ee49bca80c780bf7d8d"
+        }
+      ]
+    },
+    {
+      "version": "1.23.0",
+      "date": null,
+      "notes": [
+        "合并重复的卸载按钮：只保留“🧨 一键卸载”（程序=官方卸载+深度清理；exe/安装包/文件夹=深度清理），去掉独立的“深度清理”按钮"
+      ],
+      "assets": [
+        {
+          "kind": "exe",
+          "name": "huoli-cleaner-1.23.0.exe",
+          "url": "https://github.com/hg552/huoli-qingsuan-releases/releases/download/v1.23.0/huoli-cleaner-1.23.0.exe",
+          "size": 12544378,
+          "sha256": "8baf4a7f94874f80f6b5a3ba8fa2ab07cfd96438b0cc1752a2ee2070c423fed8"
+        }
+      ]
+    }
+  ]
+}
