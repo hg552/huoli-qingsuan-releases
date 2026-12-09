@@ -3,6 +3,38 @@
   "product": "火力清算",
   "versions": [
     {
+      "version": "1.34.0",
+      "date": "2026-12-10",
+      "notes": [
+        "精简 EXE 相比 1.33.0 体积减少 35.23%，可选工具按需下载，并提供完整离线包。",
+        "可导出不含个人数据的分享包，并从公开目录选择历史版本。",
+        "查询完整型号前先征求联网同意，区分本机实测与官网选件，用户确认后保存标记。"
+      ],
+      "assets": [
+        {
+          "kind": "exe",
+          "name": "huoli-cleaner-1.34.0.exe",
+          "url": "https://github.com/hg552/huoli-qingsuan-releases/releases/download/v1.34.0/huoli-cleaner-1.34.0.exe",
+          "size": 10913012,
+          "sha256": "97c0fed811bbfee3dc097b91e2cef7f5dead00b4488141a2f391b82e5fc9f37d"
+        },
+        {
+          "kind": "lite",
+          "name": "huoli-cleaner-1.34.0-lite.zip",
+          "url": "https://github.com/hg552/huoli-qingsuan-releases/releases/download/v1.34.0/huoli-cleaner-1.34.0-lite.zip",
+          "size": 10641750,
+          "sha256": "ff38d7263d220c73072922e393511a43fec2a8ac6214f8604ff0d785edc716e0"
+        },
+        {
+          "kind": "offline",
+          "name": "huoli-cleaner-1.34.0-offline.zip",
+          "url": "https://github.com/hg552/huoli-qingsuan-releases/releases/download/v1.34.0/huoli-cleaner-1.34.0-offline.zip",
+          "size": 14587139,
+          "sha256": "d30d12cd043ed98a96d81485b0aa159a8ebd2f8d2f9a795c1457899dc1155ef6"
+        }
+      ]
+    },
+    {
       "version": "1.33.0",
       "date": null,
       "notes": [
