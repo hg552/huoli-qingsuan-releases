@@ -3,6 +3,36 @@
   "product": "火力清算",
   "versions": [
     {
+      "version": "1.37.3",
+      "date": "2026-12-19",
+      "notes": [
+        "空间构成卡片上增加“点柱子或图例查看文件”的提示，方便发现可点击查看、加入清理清单。"
+      ],
+      "assets": [
+        {
+          "kind": "exe",
+          "name": "huoli-cleaner-1.37.3.exe",
+          "url": "https://github.com/hg552/huoli-qingsuan-releases/releases/download/v1.37.3/huoli-cleaner-1.37.3.exe",
+          "size": 11035245,
+          "sha256": "e881ed99fde8bfd2bbdf0a73ed4008b67a39025928f59118ac18b24d0bc331aa"
+        },
+        {
+          "kind": "lite",
+          "name": "huoli-cleaner-1.37.3-lite.zip",
+          "url": "https://github.com/hg552/huoli-qingsuan-releases/releases/download/v1.37.3/huoli-cleaner-1.37.3-lite.zip",
+          "size": 10764002,
+          "sha256": "af9e9f6b472b14f001ef22592746969c8b424903589d8677bd253428bfc61212"
+        },
+        {
+          "kind": "offline",
+          "name": "huoli-cleaner-1.37.3-offline.zip",
+          "url": "https://github.com/hg552/huoli-qingsuan-releases/releases/download/v1.37.3/huoli-cleaner-1.37.3-offline.zip",
+          "size": 14709391,
+          "sha256": "4bea096263e6b7de8cfb4cc436c3eed5b9c76fca5fb02fee94872affb1d48d3e"
+        }
+      ]
+    },
+    {
       "version": "1.37.2",
       "date": "2026-12-19",
       "notes": [
