@@ -3,6 +3,38 @@
   "product": "火力清算",
   "versions": [
     {
+      "version": "1.37.1",
+      "date": "2026-12-19",
+      "notes": [
+        "空间构成圆柱图可以点了：点分段或右侧图例，查看该类的文件 / 软件，可加入清理清单或删除所选。",
+        "修正微信 / QQ 文件重复计入图片音视频、文档压缩包的问题；AppData 内的 QQ 数据只统计一次。",
+        "图例在窄窗口自动合并大小与占比；切换浅色 / 深色外观立即重绘。"
+      ],
+      "assets": [
+        {
+          "kind": "exe",
+          "name": "huoli-cleaner-1.37.1.exe",
+          "url": "https://github.com/hg552/huoli-qingsuan-releases/releases/download/v1.37.1/huoli-cleaner-1.37.1.exe",
+          "size": 11033000,
+          "sha256": "8e8eec78ca6597d33197a09ac27ff3b3208396a7dca3d6ef18515d0964482284"
+        },
+        {
+          "kind": "lite",
+          "name": "huoli-cleaner-1.37.1-lite.zip",
+          "url": "https://github.com/hg552/huoli-qingsuan-releases/releases/download/v1.37.1/huoli-cleaner-1.37.1-lite.zip",
+          "size": 10762316,
+          "sha256": "defac30239948f4f94595a3d239b35c0c2b7098838d13e595534db69b5430de9"
+        },
+        {
+          "kind": "offline",
+          "name": "huoli-cleaner-1.37.1-offline.zip",
+          "url": "https://github.com/hg552/huoli-qingsuan-releases/releases/download/v1.37.1/huoli-cleaner-1.37.1-offline.zip",
+          "size": 14707705,
+          "sha256": "37ff96bb9f2ef635dee591e5dfab713ee27c237165d206c36d3b44fd4cb6733f"
+        }
+      ]
+    },
+    {
       "version": "1.37.0",
       "date": "2026-12-19",
       "notes": [
