@@ -3,6 +3,37 @@
   "product": "火力清算",
   "versions": [
     {
+      "version": "1.37.0",
+      "date": "2026-12-19",
+      "notes": [
+        "首页右侧新增“空间构成”圆柱水位图：应用和数据、图片音视频、安装包、软件、客户端、文档压缩包、系统自带的数据，用不同颜色按占比像水一样分层显示。",
+        "圆柱图带图例（名称 / 大小 / 占比），悬停柱体或图例会高亮对应层；先出快速结果，再后台补充 AppData、ProgramData 与 Windows 目录。"
+      ],
+      "assets": [
+        {
+          "kind": "exe",
+          "name": "huoli-cleaner-1.37.0.exe",
+          "url": "https://github.com/hg552/huoli-qingsuan-releases/releases/download/v1.37.0/huoli-cleaner-1.37.0.exe",
+          "size": 11014410,
+          "sha256": "db40dbe0f0496b280ca71276c9593197087a789ffda0b37c6eafdb2fdff324e4"
+        },
+        {
+          "kind": "lite",
+          "name": "huoli-cleaner-1.37.0-lite.zip",
+          "url": "https://github.com/hg552/huoli-qingsuan-releases/releases/download/v1.37.0/huoli-cleaner-1.37.0-lite.zip",
+          "size": 10743499,
+          "sha256": "fb9e135fa040eaa8db6b468d7542bab06dfa3bf8f941dd361b8817f185b99360"
+        },
+        {
+          "kind": "offline",
+          "name": "huoli-cleaner-1.37.0-offline.zip",
+          "url": "https://github.com/hg552/huoli-qingsuan-releases/releases/download/v1.37.0/huoli-cleaner-1.37.0-offline.zip",
+          "size": 14688888,
+          "sha256": "9efba7d51b894e58fd09d80f8716fe80b0361bbace1515278d0aa1d431607799"
+        }
+      ]
+    },
+    {
       "version": "1.36.0",
       "date": "2026-12-18",
       "notes": [
