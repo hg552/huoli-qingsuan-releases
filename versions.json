@@ -3,6 +3,70 @@
   "product": "火力清算",
   "versions": [
     {
+      "version": "1.36.0",
+      "date": "2026-12-18",
+      "notes": [
+        "首页改为手机式精简布局：顶部「想找什么就找什么」搜索框 + 微信 / QQ / 浏览器 大卡片。",
+        "新增应用文件细分：微信、QQ、浏览器的数据目录按子文件夹分组（如 msg\\file、msg\\video、nt_data\\Pic、Cache），并按图片/视频/语音/文档/压缩包分类，可逐层查看、清理缓存、删除所选。",
+        "新增统一搜索：输入文件名、软件名或「微信 图片」「QQ 视频」「浏览器 缓存」，一起找应用文件、软件、常用目录和注册表登记。"
+      ],
+      "assets": [
+        {
+          "kind": "exe",
+          "name": "huoli-cleaner-1.36.0.exe",
+          "url": "https://github.com/hg552/huoli-qingsuan-releases/releases/download/v1.36.0/huoli-cleaner-1.36.0.exe",
+          "size": 10997084,
+          "sha256": "119ef7f397001a73ec6cea371fa2f7cfff94117b41e729b5e820f6266299c78f"
+        },
+        {
+          "kind": "lite",
+          "name": "huoli-cleaner-1.36.0-lite.zip",
+          "url": "https://github.com/hg552/huoli-qingsuan-releases/releases/download/v1.36.0/huoli-cleaner-1.36.0-lite.zip",
+          "size": 10726042,
+          "sha256": "c7f76831d97e2702b114c0f2dc3205359968bec756f23b2fba935e9f0d83aa9f"
+        },
+        {
+          "kind": "offline",
+          "name": "huoli-cleaner-1.36.0-offline.zip",
+          "url": "https://github.com/hg552/huoli-qingsuan-releases/releases/download/v1.36.0/huoli-cleaner-1.36.0-offline.zip",
+          "size": 14671431,
+          "sha256": "f64310189c7ea65ab82e020aa18034c570dc901bfb6d3bbc9626f5a70159bfc6"
+        }
+      ]
+    },
+    {
+      "version": "1.35.0",
+      "date": "2026-12-18",
+      "notes": [
+        "新增“⚡ 快捷模式”：一个窗口里搜索已安装软件、桌面/开始菜单快捷方式、常用目录和注册表登记，选中后自动查清关联的文件与注册表。",
+        "快捷模式一键拔起：先备份注册表，再把文件/目录与注册表项、启动项、服务、快捷方式、计划任务一起清除并逐项复核。",
+        "入口：顶部按钮、首页卡片、导航栏、工具菜单、右键菜单，或按 Ctrl+Shift+Q。"
+      ],
+      "assets": [
+        {
+          "kind": "exe",
+          "name": "huoli-cleaner-1.35.0.exe",
+          "url": "https://github.com/hg552/huoli-qingsuan-releases/releases/download/v1.35.0/huoli-cleaner-1.35.0.exe",
+          "size": 10946250,
+          "sha256": "d9ae1fa370eeebb2231c5f59250a53b4aa6ec5ee55c004c4a58051b0c22d063d"
+        },
+        {
+          "kind": "lite",
+          "name": "huoli-cleaner-1.35.0-lite.zip",
+          "url": "https://github.com/hg552/huoli-qingsuan-releases/releases/download/v1.35.0/huoli-cleaner-1.35.0-lite.zip",
+          "size": 10675406,
+          "sha256": "81e94e4fc1dd1a1d38a4e59104b2142dbfed2d7aafce1530366bb58d11583eb9"
+        },
+        {
+          "kind": "offline",
+          "name": "huoli-cleaner-1.35.0-offline.zip",
+          "url": "https://github.com/hg552/huoli-qingsuan-releases/releases/download/v1.35.0/huoli-cleaner-1.35.0-offline.zip",
+          "size": 14620796,
+          "sha256": "3134469a5e40560a9632689b5420a3f7599ab37f712c9017519f581787a88347"
+        }
+      ]
+    },
+    {
       "version": "1.34.0",
       "date": "2026-12-10",
       "notes": [
