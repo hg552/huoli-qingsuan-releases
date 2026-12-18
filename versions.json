@@ -3,6 +3,37 @@
   "product": "火力清算",
   "versions": [
     {
+      "version": "1.37.2",
+      "date": "2026-12-19",
+      "notes": [
+        "分类明细按类型只显示可用按钮（文件类：加入清单 / 删除所选；软件类：快捷模式 / 加入清单；应用数据：细分查看）。",
+        "明细列表把图片、视频、语音、安装包、文档、压缩包分别标注，寻找更直接。"
+      ],
+      "assets": [
+        {
+          "kind": "exe",
+          "name": "huoli-cleaner-1.37.2.exe",
+          "url": "https://github.com/hg552/huoli-qingsuan-releases/releases/download/v1.37.2/huoli-cleaner-1.37.2.exe",
+          "size": 11032944,
+          "sha256": "3e3142c34af068138581a9fa30878a964c87e7b92079facc64339d0519e308cf"
+        },
+        {
+          "kind": "lite",
+          "name": "huoli-cleaner-1.37.2-lite.zip",
+          "url": "https://github.com/hg552/huoli-qingsuan-releases/releases/download/v1.37.2/huoli-cleaner-1.37.2-lite.zip",
+          "size": 10762121,
+          "sha256": "0bcdbe0f35daa46e91f8d863b8e0ecc35436bbaefaac3ab1513521524f386d26"
+        },
+        {
+          "kind": "offline",
+          "name": "huoli-cleaner-1.37.2-offline.zip",
+          "url": "https://github.com/hg552/huoli-qingsuan-releases/releases/download/v1.37.2/huoli-cleaner-1.37.2-offline.zip",
+          "size": 14707510,
+          "sha256": "e6d03e41b7e2cbf8456d732d1658f7c7ca19e17e10706ed5fa9117610146ad28"
+        }
+      ]
+    },
+    {
       "version": "1.37.1",
       "date": "2026-12-19",
       "notes": [
