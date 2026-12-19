@@ -3,6 +3,158 @@
   "product": "火力清算",
   "versions": [
     {
+      "version": "1.37.10",
+      "date": "2026-12-19",
+      "notes": [
+        "空间构成图升级为分层动态构成图：旧数据淡出、新数据淡入，各层错开出现并从底部逐层叠加。",
+        "增加层间高光、虚线层级刻度、玻璃容器反光和柔和液面，让占用结构更有层次。"
+      ],
+      "assets": [
+        {
+          "kind": "exe",
+          "name": "huoli-cleaner-1.37.10.exe",
+          "url": "https://github.com/hg552/huoli-qingsuan-releases/releases/download/v1.37.10/huoli-cleaner-1.37.10.exe",
+          "size": 11040964,
+          "sha256": "9ab8401a81487befb9647b3b8fb3436304b7a5aef13bec4bba37b5948ad6a4bc"
+        },
+        {
+          "kind": "lite",
+          "name": "huoli-cleaner-1.37.10-lite.zip",
+          "url": "https://github.com/hg552/huoli-qingsuan-releases/releases/download/v1.37.10/huoli-cleaner-1.37.10-lite.zip",
+          "size": 10769053,
+          "sha256": "1693ae7204362d1758db9daf4369e57162fc987ad5cccdd24586f581c62bb4ae"
+        },
+        {
+          "kind": "offline",
+          "name": "huoli-cleaner-1.37.10-offline.zip",
+          "url": "https://github.com/hg552/huoli-qingsuan-releases/releases/download/v1.37.10/huoli-cleaner-1.37.10-offline.zip",
+          "size": 14714442,
+          "sha256": "b47a8c0848b8883fb8515515f32614acf0c3b2675dd8de9ba63614cdd819dc57"
+        }
+      ]
+    },
+    {
+      "version": "1.37.9",
+      "date": "2026-12-19",
+      "notes": [
+        "移除主界面顶部重复的“回到首页”按钮，让工作区更简洁；首页仍可通过菜单中的“快速入口”进入。"
+      ],
+      "assets": [
+        {
+          "kind": "exe",
+          "name": "huoli-cleaner-1.37.9.exe",
+          "url": "https://github.com/hg552/huoli-qingsuan-releases/releases/download/v1.37.9/huoli-cleaner-1.37.9.exe",
+          "size": 11038371,
+          "sha256": "e218f50bb0c511a34e94a4d7cd9a591e2abc00d2ab2f7c5d6d49ec5398a7730f"
+        },
+        {
+          "kind": "lite",
+          "name": "huoli-cleaner-1.37.9-lite.zip",
+          "url": "https://github.com/hg552/huoli-qingsuan-releases/releases/download/v1.37.9/huoli-cleaner-1.37.9-lite.zip",
+          "size": 10766499,
+          "sha256": "e1fb94ea5571ccfa5c0ca2f6486b8250c55717b205c5be004a6f985b820e16af"
+        },
+        {
+          "kind": "offline",
+          "name": "huoli-cleaner-1.37.9-offline.zip",
+          "url": "https://github.com/hg552/huoli-qingsuan-releases/releases/download/v1.37.9/huoli-cleaner-1.37.9-offline.zip",
+          "size": 14711888,
+          "sha256": "233827c843328e60a27e7bae1133e580806d5290dd75c21f1a96487b0a8c0428"
+        }
+      ]
+    },
+    {
+      "version": "1.37.8",
+      "date": "2026-12-19",
+      "notes": [
+        "新增轻商小清新双主题：白色版与黑色版，统一低饱和薄荷绿配色、卡片、按钮和列表样式。"
+      ],
+      "assets": [
+        {
+          "kind": "exe",
+          "name": "huoli-cleaner-1.37.8.exe",
+          "url": "https://github.com/hg552/huoli-qingsuan-releases/releases/download/v1.37.8/huoli-cleaner-1.37.8.exe",
+          "size": 11038111,
+          "sha256": "84344d58aa64dfff1741bb7f338894431d7e5ae6e487b4a79454e90caaed27c3"
+        },
+        {
+          "kind": "lite",
+          "name": "huoli-cleaner-1.37.8-lite.zip",
+          "url": "https://github.com/hg552/huoli-qingsuan-releases/releases/download/v1.37.8/huoli-cleaner-1.37.8-lite.zip",
+          "size": 10767007,
+          "sha256": "38c0a4e39bad584bd9d169ca80357ccbadb284b39cb8ebc7401e1b8b049c0ef6"
+        },
+        {
+          "kind": "offline",
+          "name": "huoli-cleaner-1.37.8-offline.zip",
+          "url": "https://github.com/hg552/huoli-qingsuan-releases/releases/download/v1.37.8/huoli-cleaner-1.37.8-offline.zip",
+          "size": 14712396,
+          "sha256": "df63d1567e464637aa40012dfb26b33302d10bc3801fe8e77422c1ac42bffaee"
+        }
+      ]
+    },
+    {
+      "version": "1.37.7",
+      "date": "2026-12-19",
+      "notes": [
+        "首页磁盘入口移到右侧上方，卡片根据窗口宽度自动横向排列，支持 1～3 列弹性布局。",
+        "左侧文件树增加隐藏/显示按钮；隐藏后右侧首页自动扩展，点击“在左侧展开”时会自动恢复左栏并定位。"
+      ],
+      "assets": [
+        {
+          "kind": "exe",
+          "name": "huoli-cleaner-1.37.7.exe",
+          "url": "https://github.com/hg552/huoli-qingsuan-releases/releases/download/v1.37.7/huoli-cleaner-1.37.7.exe",
+          "size": 11038240,
+          "sha256": "8820c9ae87bb8cabb8682e8fce6440b1067d8b0fa002a60aba51e48ca7ce2d68"
+        },
+        {
+          "kind": "lite",
+          "name": "huoli-cleaner-1.37.7-lite.zip",
+          "url": "https://github.com/hg552/huoli-qingsuan-releases/releases/download/v1.37.7/huoli-cleaner-1.37.7-lite.zip",
+          "size": 10766782,
+          "sha256": "4715824e33be4792bc2a56b6608950ea0eaf9ec5d05094ad1c5d3bb1319439ad"
+        },
+        {
+          "kind": "offline",
+          "name": "huoli-cleaner-1.37.7-offline.zip",
+          "url": "https://github.com/hg552/huoli-qingsuan-releases/releases/download/v1.37.7/huoli-cleaner-1.37.7-offline.zip",
+          "size": 14712171,
+          "sha256": "f026c027ff5b0a092c7629c73aad77128e0b22bb456d8b4833d02e5bfdce3afd"
+        }
+      ]
+    },
+    {
+      "version": "1.37.6",
+      "date": "2026-12-19",
+      "notes": [
+        "优化首页“应用文件细分”卡片：应用图标、名称、分类说明、占用量和细分按钮重新分层，信息更易扫读。"
+      ],
+      "assets": [
+        {
+          "kind": "exe",
+          "name": "huoli-cleaner-1.37.6.exe",
+          "url": "https://github.com/hg552/huoli-qingsuan-releases/releases/download/v1.37.6/huoli-cleaner-1.37.6.exe",
+          "size": 11035761,
+          "sha256": "6c55798b93dc34c15763fd62480a723dafd678d629061e25600fcfed789aa452"
+        },
+        {
+          "kind": "lite",
+          "name": "huoli-cleaner-1.37.6-lite.zip",
+          "url": "https://github.com/hg552/huoli-qingsuan-releases/releases/download/v1.37.6/huoli-cleaner-1.37.6-lite.zip",
+          "size": 10764645,
+          "sha256": "8735126163bb0842d733608a6b7e6ff53c0ab2451506e295afa22ec2f0710693"
+        },
+        {
+          "kind": "offline",
+          "name": "huoli-cleaner-1.37.6-offline.zip",
+          "url": "https://github.com/hg552/huoli-qingsuan-releases/releases/download/v1.37.6/huoli-cleaner-1.37.6-offline.zip",
+          "size": 14710034,
+          "sha256": "5fee4671a882457a19c50c5f73108f299fab3abdf1215d16c1ae88d28bfa93fc"
+        }
+      ]
+    },
+    {
       "version": "1.37.5",
       "date": "2026-12-19",
       "notes": [
