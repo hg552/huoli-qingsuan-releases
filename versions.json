@@ -30,6 +30,13 @@
           "url": "https://github.com/hg552/huoli-qingsuan-releases/releases/download/v1.37.10/huoli-cleaner-1.37.10-offline.zip",
           "size": 14714442,
           "sha256": "b47a8c0848b8883fb8515515f32614acf0c3b2675dd8de9ba63614cdd819dc57"
+        },
+        {
+          "kind": "setup",
+          "name": "HuoliQingsuan-1.37.10-Setup.exe",
+          "url": "https://github.com/hg552/huoli-qingsuan-releases/releases/download/v1.37.10/HuoliQingsuan-1.37.10-Setup.exe",
+          "size": 25112077,
+          "sha256": "f2c40bcbee80c202d65c9bd94bef38bccae6ae6d84e29a95e6554019c84b4e69"
         }
       ]
     },
