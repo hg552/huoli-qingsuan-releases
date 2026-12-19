@@ -3,6 +3,36 @@
   "product": "火力清算",
   "versions": [
     {
+      "version": "1.37.4",
+      "date": "2026-12-19",
+      "notes": [
+        "左侧筛选栏增加“收起全部”按钮：一键收起桌面盘、C盘等所有已展开的分组、磁盘和文件夹。"
+      ],
+      "assets": [
+        {
+          "kind": "exe",
+          "name": "huoli-cleaner-1.37.4.exe",
+          "url": "https://github.com/hg552/huoli-qingsuan-releases/releases/download/v1.37.4/huoli-cleaner-1.37.4.exe",
+          "size": 11035957,
+          "sha256": "bdb470ab0a450a59b8b9b18afaa62560ca324d9e930883636d398071e4269e64"
+        },
+        {
+          "kind": "lite",
+          "name": "huoli-cleaner-1.37.4-lite.zip",
+          "url": "https://github.com/hg552/huoli-qingsuan-releases/releases/download/v1.37.4/huoli-cleaner-1.37.4-lite.zip",
+          "size": 10764935,
+          "sha256": "c09ef4a63cea6bea5e902209c11aad4c02d98ad09a8e45102f85b7ba31f94624"
+        },
+        {
+          "kind": "offline",
+          "name": "huoli-cleaner-1.37.4-offline.zip",
+          "url": "https://github.com/hg552/huoli-qingsuan-releases/releases/download/v1.37.4/huoli-cleaner-1.37.4-offline.zip",
+          "size": 14710324,
+          "sha256": "68d88e2e2c025188eea123f328f83beac753551d1173f2ae6228a98211bc18db"
+        }
+      ]
+    },
+    {
       "version": "1.37.3",
       "date": "2026-12-19",
       "notes": [
