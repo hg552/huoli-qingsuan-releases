@@ -14,29 +14,29 @@
           "kind": "exe",
           "name": "huoli-cleaner-1.37.10.exe",
           "url": "https://github.com/hg552/huoli-qingsuan-releases/releases/download/v1.37.10/huoli-cleaner-1.37.10.exe",
-          "size": 11040964,
-          "sha256": "9ab8401a81487befb9647b3b8fb3436304b7a5aef13bec4bba37b5948ad6a4bc"
+          "size": 11016888,
+          "sha256": "b4a090ca025a00a813aa19c4f397cf19c8f4ea82f93c5be0c94b7c52391f724b"
         },
         {
           "kind": "lite",
           "name": "huoli-cleaner-1.37.10-lite.zip",
           "url": "https://github.com/hg552/huoli-qingsuan-releases/releases/download/v1.37.10/huoli-cleaner-1.37.10-lite.zip",
-          "size": 10769053,
-          "sha256": "1693ae7204362d1758db9daf4369e57162fc987ad5cccdd24586f581c62bb4ae"
+          "size": 10757662,
+          "sha256": "28ddb1600207a66507782f8418771c0a099426ccf130e0ca1d7f6f1df6f726b4"
         },
         {
           "kind": "offline",
           "name": "huoli-cleaner-1.37.10-offline.zip",
           "url": "https://github.com/hg552/huoli-qingsuan-releases/releases/download/v1.37.10/huoli-cleaner-1.37.10-offline.zip",
-          "size": 14714442,
-          "sha256": "b47a8c0848b8883fb8515515f32614acf0c3b2675dd8de9ba63614cdd819dc57"
+          "size": 14703051,
+          "sha256": "ef485fa82097b6c1e8d7cc27888b0d33f05329c8074137e74ad91a9d5a0b5c6b"
         },
         {
           "kind": "setup",
           "name": "HuoliQingsuan-1.37.10-Setup.exe",
           "url": "https://github.com/hg552/huoli-qingsuan-releases/releases/download/v1.37.10/HuoliQingsuan-1.37.10-Setup.exe",
-          "size": 25112077,
-          "sha256": "f2c40bcbee80c202d65c9bd94bef38bccae6ae6d84e29a95e6554019c84b4e69"
+          "size": 25112518,
+          "sha256": "c8c8037377123e3f3a8a666ed54606df4970b7226e6cadc3cd14e5fac2929ede"
         }
       ]
     },
