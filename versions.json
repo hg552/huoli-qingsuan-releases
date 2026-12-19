@@ -3,6 +3,37 @@
   "product": "火力清算",
   "versions": [
     {
+      "version": "1.37.5",
+      "date": "2026-12-19",
+      "notes": [
+        "优化主界面视觉层级：减少重复入口、收紧按钮间距、优化左侧列表表头与列宽、统一青绿色主题和卡片边界。",
+        "首页搜索快捷项改为紧凑标签样式，空间构成卡片与左右栏对齐，主按钮悬停时文字保持清晰。"
+      ],
+      "assets": [
+        {
+          "kind": "exe",
+          "name": "huoli-cleaner-1.37.5.exe",
+          "url": "https://github.com/hg552/huoli-qingsuan-releases/releases/download/v1.37.5/huoli-cleaner-1.37.5.exe",
+          "size": 11035177,
+          "sha256": "f9482e8892188b84a401474ffa2223363478e9db784f439c53a2faf1663eb268"
+        },
+        {
+          "kind": "lite",
+          "name": "huoli-cleaner-1.37.5-lite.zip",
+          "url": "https://github.com/hg552/huoli-qingsuan-releases/releases/download/v1.37.5/huoli-cleaner-1.37.5-lite.zip",
+          "size": 10763594,
+          "sha256": "6d729bfcc91b2a8aeae6a0ff3b22053e091c1654d37f701f858648960bf19f16"
+        },
+        {
+          "kind": "offline",
+          "name": "huoli-cleaner-1.37.5-offline.zip",
+          "url": "https://github.com/hg552/huoli-qingsuan-releases/releases/download/v1.37.5/huoli-cleaner-1.37.5-offline.zip",
+          "size": 14708983,
+          "sha256": "ba33d49bf6dc739935126f30ac9db9d0b8c63ec4fafed48f76394be6cd2f5e89"
+        }
+      ]
+    },
+    {
       "version": "1.37.4",
       "date": "2026-12-19",
       "notes": [
